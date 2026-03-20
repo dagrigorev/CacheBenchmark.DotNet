@@ -1,0 +1,76 @@
+# Visual Studio
+.vs/
+.vscode/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.vcxproj.user
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+artifacts/
+TestResults/
+_build/
+
+# Publish / deployment
+publish/
+*.Publish.xml
+*.zip
+*.tar.gz
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+project.assets.json
+project.nuget.cache
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+_ReSharper*/
+*.DotSettings.user
+
+# VS Code extensions / workspace
+.vscode/
+
+# Logs, temp files, coverage
+*.log
+logs/
+coverage/
+*.coverage
+*.coveragexml
+coverage*.xml
+
+# Database files
+*.mdf
+*.ldf
+*.sqlite
+*.db
+*.db-shm
+*.db-wal
+
+# Local secrets / environment
+secrets.json
+local.settings.json
+.env
+.env.local
+
+# OS generated
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Node / frontend
+node_modules/
+bower_components/
+
+# Misc
+.vagrant/
+*.lock
+*.userprefs

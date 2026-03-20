@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  redis:
+    image: redis:7.4
+    container_name: bench-redis
+    ports:
+      - "6379:6379"
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+
+  memcached:
+    image: memcached:1.6
+    container_name: bench-memcached
+    ports:
+      - "11211:11211"
+    command: ["memcached", "-m", "256", "-c", "1024", "-v"]
+
+  # voidcache:
+  #   image: your-registry/voidcache:latest
+  #   container_name: bench-voidcache
+  #   ports:
+  #     - "6380:6379"
